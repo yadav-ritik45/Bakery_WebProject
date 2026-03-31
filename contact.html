@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Cakery</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+
+<style>
+    /* Contact Page */
+
+.contact-form{
+display:flex;
+flex-direction:column;
+gap:1rem;
+max-width:400px;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+padding:.8rem;
+border:1px solid var(--light-grey);
+border-radius:.5rem;
+font-size:.9rem;
+
+}
+
+.contact-form textarea{
+resize:none;
+}
+
+.contact-form button{
+
+width:150px;
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+<nav class="navbar container">
+
+<div class="logo">
+<a href="index.html" class="logo-txt">
+Cake<span>ry.</span>
+</a>
+</div>
+
+<ul class="navlist" id="navlist">
+
+<li><a href="index.html" class="navlinks">Home</a></li>
+<li><a href="about.html" class="navlinks">About</a></li>
+<li><a href="menu.html" class="navlinks">Menu</a></li>
+<li><a href="restaurant.html" class="navlinks">Restaurant</a></li>
+<li><a href="order.html" class="navlinks">Order</a></li>
+<li><a href="contact.html" class="navlinks active">Contact</a></li>
+
+</ul>
+
+<div class="nav-icons">
+
+<a href="#" class="icons-link">
+<i class="fa-solid fa-user"></i>
+</a>
+
+<a href="#" class="icons-link">
+<i class="fa-solid fa-shopping-cart"></i>
+</a>
+
+</div>
+
+<div class="hamburger" id="hamburger">
+
+<div class="burger"></div>
+<div class="burger"></div>
+<div class="burger"></div>
+
+</div>
+
+</nav>
+</header>
+
+
+<!-- Contact Section -->
+
+<main>
+
+<section class="other-section container">
+
+<div class="column-container">
+
+<h2>Contact Us</h2>
+
+<p data-type="centered-txt">
+Have any questions or want to order a cake?  
+Feel free to contact us anytime.
+</p>
+
+
+<div class="row-container">
+
+<!-- Contact Form -->
+
+<div class="content">
+
+<form class="contact-form">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<input type="text" placeholder="Subject">
+
+<textarea placeholder="Your Message" rows="5"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+
+<!-- Contact Info -->
+
+<div class="content">
+
+<h3>Our Contact Info</h3>
+
+<p>
+<i class="fa-solid fa-location-dot"></i>
+ABC Street, Delhi
+</p>
+
+<p>
+<i class="fa-solid fa-phone"></i>
++91 91252 57303
+</p>
+
+<p>
+<i class="fa-solid fa-envelope"></i>
+info@example.com
+</p>
+
+<p>
+<i class="fa-solid fa-clock"></i>
+Mon - Sun : 9 AM - 10 PM
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<!-- Footer -->
+<footer class="footer">
+
+<div class="column-container container mint-glow">
+
+<div class="card-container">
+
+<div class="column">
+
+<div class="logo">
+<a href="#" class="logo-txt">
+Cake<span>ry.</span>
+</a>
+</div>
+
+<p data-type="balaced-txt">
+Fresh cakes and bakery items made with love.
+</p>
+
+</div>
+
+<div class="column">
+
+<h4>Contact</h4>
+
+<ul class="footer-list">
+
+<li>
+<i class="fa-solid fa-location-dot"></i>
+ABC Street, Delhi
+</li>
+
+<li>
+<i class="fa-solid fa-phone"></i>
++91 91252 57303
+</li>
+
+<li>
+<i class="fa-solid fa-envelope"></i>
+info@example.com
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="line"></div>
+
+<h4>
+© Copyright Cakery. All Rights Reserved
+</h4>
+
+</div>
+
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>

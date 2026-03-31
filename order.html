@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order | Cakery Bakery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <!-- Header -->
+    <header>
+        <nav class="navbar container">
+            <div class="logo">
+                <a href="index.html" class="logo-txt">
+                    Cake<span>ry.</span>
+                </a>
+            </div>
+
+            <ul class="navlist" id="navlist">
+                <li><a href="index.html" class="navlinks">Home</a></li>
+                <li><a href="about.html" class="navlinks">About</a></li>
+                <li><a href="menu.html" class="navlinks">Menu</a></li>
+                <li><a href="restaurant.html" class="navlinks">Resturant</a></li>
+                <li><a href="order.html" class="navlinks active">Order</a></li>
+                <li><a href="contact.html" class="navlinks">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="#" class="icons-link"><i class="fa-solid fa-user"></i></a>
+                <a href="#" class="icons-link"><i class="fa-solid fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <div class="burger"></div>
+                <div class="burger"></div>
+                <div class="burger"></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section container mint-glow">
+        <div class="content">
+            <h1>Order Your Favorite Cakes & Snacks!</h1>
+            <p>Delicious bakery items delivered fresh to your doorstep. Choose from cakes, cookies, muffins, and more.</p>
+            <div class="btn-container">
+                <button>Browse Menu</button>
+                <button data-type="bordered-btn">Order Now</button>
+            </div>
+        </div>
+        <div class="image-container">
+            <img src="images/cake.png" alt="Bakery Hero Image">
+        </div>
+    </section>
+
+    <!-- Order Categories -->
+    <section class="other-section container">
+        <div class="column-container">
+            <h2>Choose Your Category</h2>
+            <div class="card-container">
+                <div class="card" data-type="category">
+                    <img src="images/pastery.png" alt="Cakes">
+                    <h3>Cakes</h3>
+                </div>
+                <div class="card" data-type="category">
+                    <img src="images/cookie.png" alt="Cookies">
+                    <h3>Cookies</h3>
+                </div>
+                <div class="card" data-type="category">
+                    <img src="images/muffins.jpg" alt="Muffins">
+                    <h3>Muffins</h3>
+                </div>
+                <div class="card" data-type="category">
+                    <img src="images/bread.png" alt="Bread">
+                    <h3>Breads</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Order Items -->
+    <section class="other-section container">
+        <div class="column-container">
+            <h2>Featured Items</h2>
+            <div class="card-container">
+                <div class="card" data-type="items">
+                    <div class="image-part"><img src="images/birthday cake.jpg" alt="Birthday Cake"></div>
+                    <div class="detail">
+                        <h4>$15.00</h4>
+                        <h4>Birthday Cake</h4>
+                        <button data-type="bordered-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="card" data-type="items">
+                    <div class="image-part"><img src="images/waffles.jpg" alt="Waffles"></div>
+                    <div class="detail">
+                        <h4>$12.00</h4>
+                        <h4>Waffles</h4>
+                        <button data-type="bordered-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="card" data-type="items">
+                    <div class="image-part"><img src="images/muffins.jpg" alt="Muffins"></div>
+                    <div class="detail">
+                        <h4>$10.00</h4>
+                        <h4>Muffins</h4>
+                        <button data-type="bordered-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="card" data-type="items">
+                    <div class="image-part"><img src="images/cookies.jpg" alt="Cookies"></div>
+                    <div class="detail">
+                        <h4>$8.00</h4>
+                        <h4>Chocolate Cookies</h4>
+                        <button data-type="bordered-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="other-section container">
+        <div class="column-container">
+            <h2>Ready to Order?</h2>
+            <p>Place your order now and enjoy fresh bakery items at your home!</p>
+            <div class="btn-container">
+                <button data-type="bordered-btn">Order Now</button>
+                <button>Browse Menu</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="column-container container mint-glow">
+            <div class="card-container">
+                <div class="column">
+                    <div class="logo">
+                        <a href="#" class="logo-txt">
+                            Cake<span>ry.</span>
+                        </a>
+                    </div>
+                    <p data-type="balaced-txt">Freshly baked treats for every occasion delivered with love.</p>
+                </div>
+            </div>
+            <div class="line"></div>
+            <h4>&copy; 2026 Cakery. All Rights Reserved</h4>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Page - Cakery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <nav class="navbar container">
+        <div class="logo">
+            <a href="#" class="logo-txt">Cake<span>ry.</span></a>
+        </div>
+        <ul class="navlist" id="navlist">
+            <li><a href="index.html" class="navlinks">Home</a></li>
+            <li><a href="about.html" class="navlinks">About</a></li>
+            <li><a href="menu.html" class="navlinks">Menu</a></li>
+            <li><a href="restaurant.html" class="navlinks active">Restaurant</a></li>
+            <li><a href="order.html" class="navlinks">Order</a></li>
+            <li><a href="contact.html" class="navlinks">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="#" class="icons-link"><i class="fa-solid fa-user"></i></a>
+            <a href="#" class="icons-link"><i class="fa-solid fa-shopping-cart"></i></a>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <div class="burger"></div>
+            <div class="burger"></div>
+            <div class="burger"></div>
+        </div>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero-section container mint-glow">
+    <div class="content">
+        <h1>Welcome To Our Restaurant</h1>
+        <p>Experience the perfect ambiance with delicious cakes, pastries, and bakery delights freshly baked for you every day!</p>
+        <div class="btn-container">
+            <button>Explore Menu</button>
+            <button data-type="bordered-btn">Book Table</button>
+        </div>
+    </div>
+    <div class="image-container">
+        <img src="images/restaurant-hero.png" alt="Restaurant Interior">
+    </div>
+</section>
+
+<!-- Featured Menu -->
+<section class="other-section container">
+    <div class="column-container">
+        <h2>Our Menu Highlights</h2>
+        <p data-type="centered-txt">Choose from a variety of cakes, sandwiches, cookies, and more, all freshly baked with love.</p>
+        <div class="card-container">
+            <div class="card" data-type="items">
+                <div class="image-part"><img src="images/cake.png" alt="Cake"></div>
+                <div class="detail"><h4>$12.00</h4><h4>Chocolate Cake</h4></div>
+            </div>
+            <div class="card" data-type="items">
+                <div class="image-part"><img src="images/sandwich.png" alt="Sandwich"></div>
+                <div class="detail"><h4>$8.00</h4><h4>Veg Sandwich</h4></div>
+            </div>
+            <div class="card" data-type="items">
+                <div class="image-part"><img src="images/cookie.png" alt="Cookie"></div>
+                <div class="detail"><h4>$5.00</h4><h4>Chocolate Chip Cookie</h4></div>
+            </div>
+            <div class="card" data-type="items">
+                <div class="image-part"><img src="images/bread.png" alt="Bread"></div>
+                <div class="detail"><h4>$3.00</h4><h4>Fresh Bread</h4></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Chef Specials -->
+<section class="other-section container">
+    <div class="column-container">
+        <h2>Chef's Special</h2>
+        <p data-type="centered-txt">Discover the exclusive dishes prepared by our expert chefs, curated for a delightful dining experience.</p>
+        <div class="card-container">
+            <div class="card" data-type="items">
+                <div class="image-part"><img src="images/chef-special1.png" alt="Special Dish"></div>
+                <div class="detail"><h4>$20.00</h4><h4>Strawberry Cheesecake</h4></div>
+            </div>
+            <div class="card" data-type="items">
+                <div class="image-part"><img src="images/chef-special2.png" alt="Special Dish"></div>
+                <div class="detail"><h4>$18.00</h4><h4>Blueberry Muffins</h4></div>
+            </div>
+            <div class="card" data-type="items">
+                <div class="image-part"><img src="images/chef-special3.png" alt="Special Dish"></div>
+                <div class="detail"><h4>$15.00</h4><h4>Banana Waffles</h4></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Reservation Section -->
+<section class="other-section container">
+    <div class="column-container">
+        <h2>Reserve Your Table</h2>
+        <p data-type="centered-txt">Book your spot and enjoy a cozy dining experience with our delicious menu items and desserts.</p>
+        <form class="form-container">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="date" placeholder="Date" required>
+            <input type="time" placeholder="Time" required>
+            <input type="submit" value="Reserve Table" class="form-btn">
+        </form>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="column-container container mint-glow">
+        <div class="card-container">
+            <div class="column">
+                <div class="logo"><a href="#" class="logo-txt">Cake<span>ry.</span></a></div>
+                <p data-type="balaced-txt">Enjoy freshly baked items daily at our cozy restaurant and bakery.</p>
+                <div class="icons">
+                    <a href="#" class="icons-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="icons-link"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="icons-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="icons-link"><i class="fa-brands fa-linkedin in"></i></a>
+                </div>
+            </div>
+            <div class="column">
+                <h4>Contact</h4>
+                <ul class="footer-list">
+                    <li><a href="#" class="icons-link"><i class="fa-solid fa-location-dot"></i></a> <a href="#" class="footer-links">ABC Street, Delhi</a></li>
+                    <li><a href="#" class="icons-link"><i class="fa-solid fa-phone"></i></a> <a href="#" class="footer-links">+91 91252 57303</a></li>
+                    <li><a href="#" class="icons-link"><i class="fa-solid fa-envelope"></i></a> <a href="#" class="footer-links">info@example.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="line"></div>
+        <h4>&copy; Copyright Cakery. All Rights Reserved</h4>
+    </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
